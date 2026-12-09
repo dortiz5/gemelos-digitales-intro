@@ -2,9 +2,9 @@
 
 *David Ortiz-Puerta, Ph.D.* — Escuela de Ingeniería Civil Biomédica, Universidad de Valparaíso
 
-Material de una clase introductoria sobre gemelos digitales. La clase parte de una pregunta concreta: ¿qué le falta a una simulación computacional para apoyar un diagnóstico o una decisión sobre un sistema físico específico?
+Material de una clase introductoria sobre gemelos digitales: qué son, en qué se diferencian de una simulación o de un sistema de monitoreo y qué herramientas se necesitan para construirlos.
 
-Una simulación resuelve el problema directo una vez: dados los parámetros, calcula la respuesta. Un gemelo digital resuelve un problema inverso durante toda la vida del sistema: con las mediciones que van llegando, estima estado y parámetros con su incertidumbre, predice la evolución del sistema y toma una decisión que vuelve sobre él. La clase organiza esa idea en cuatro ingredientes (modelo, datos, asimilación y decisión) y distingue entre modelo, sombra y gemelo según hacia dónde fluye la información.
+Un gemelo digital es una representación computacional de un sistema físico específico, que se actualiza con los datos de ese sistema, cuantifica su incertidumbre, predice cómo evolucionará y apoya decisiones sobre él. La clase presenta los cuatro elementos que lo componen (modelo, datos, asimilación y decisión), revisa los fundamentos de cuantificación de incertidumbre, asimilación de datos y decisión bajo incertidumbre, y discute ejemplos en ingeniería y medicina. Termina con una práctica en Python.
 
 ## Contenidos
 
